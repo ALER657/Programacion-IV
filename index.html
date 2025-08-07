@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 2</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Ingresar producto</h1>
+        <label for="nombre">Nombre</label> <br>
+        <input type="text" name="nombre" id="nombre"> <br><br>
+        <label for="precio">Precio</label> <br>
+        <input type="number" name="precio" id="precio"> <br><br>
+        <label for="stock">Stock</label> <br>
+        <input type="number" name="stock" id="stock"> <br><br>
+        <button id="agregar">Agregar articulo</button>
+
+        <br><br>
+        <div class="contenedorTabla">
+            <table id="tabla">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Precio</th>
+                        <th>Stock</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
